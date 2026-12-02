@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team Registration & Contact — Mumbai Turf League (MTL)</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Bebas Neue + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Leaflet CSS for Maps -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+        <img src="../images/general/Logo.jpeg" alt="MTL Logo" class="brand-logo-img" />
+        <span class="brand-text">MTL <span>LEAGUE</span></span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutUs.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments</a></li>
+          <li class="nav-item"><a class="nav-link" href="teams.html">Teams & Players</a></li>
+          <li class="nav-item"><a class="nav-link" href="stats.html">Stats & Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact & Register</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-register-nav ms-lg-2">Register Team</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="section-pad bg-dark text-center pt-5 mt-5">
+    <div class="container pt-4">
+      <span class="section-subtitle">JOIN THE LEAGUE</span>
+      <h1 class="display-title display-4 text-white">Team Registration & Contact</h1>
+      <p class="section-desc">Submit your team entry form below or reach out to MTL tournament organizers.</p>
+    </div>
+  </section>
+
+  <!-- TEAM REGISTRATION FORM SECTION -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-9">
+          <div class="mtl-card">
+            
+            <div class="d-flex align-items-center gap-3 mb-4 border-bottom border-secondary border-opacity-25 pb-3">
+              <div class="card-icon mb-0"><i class="bi bi-trophy-fill"></i></div>
+              <div>
+                <h3 class="card-title text-white mb-0">Official Team Registration Form</h3>
+                <p class="text-muted small mb-0">Fill in captain and squad details. Submissions are reviewed by MTL Admin.</p>
+              </div>
+            </div>
+
+            <form id="team-registration-form">
+              <!-- Select Tournament -->
+              <div class="mb-4">
+                <label class="form-label form-label-mtl">1. Select Tournament *</label>
+                <select id="reg-tournament-select" class="form-select form-select-mtl" required>
+                  <!-- Filled dynamically by js/contact.js -->
+                </select>
+              </div>
+
+              <!-- Team & Captain Info -->
+              <div class="row g-3 mb-4">
+                <div class="col-12 col-md-6">
+                  <label class="form-label form-label-mtl">2. Team Name *</label>
+                  <input type="text" id="reg-team-name" class="form-control form-control-mtl" placeholder="e.g. Bandra Strikers FC" required />
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label form-label-mtl">3. Captain Name *</label>
+                  <input type="text" id="reg-captain-name" class="form-control form-control-mtl" placeholder="Full Name of Team Captain" required />
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label form-label-mtl">4. Captain Phone Number *</label>
+                  <input type="tel" id="reg-captain-phone" class="form-control form-control-mtl" placeholder="+91 98765 43210" required />
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label form-label-mtl">5. Captain Email Address</label>
+                  <input type="email" id="reg-captain-email" class="form-control form-control-mtl" placeholder="captain@email.com" />
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label form-label-mtl">6. Captain / Team Instagram ID</label>
+                  <input type="text" id="reg-insta-handle" class="form-control form-control-mtl" placeholder="@team_name_official" />
+                </div>
+              </div>
+
+              <!-- Dynamic Player List -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <label class="form-label form-label-mtl mb-0">7. Squad Player Roster *</label>
+                  <button type="button" id="btn-add-player-row" class="btn btn-outline-success btn-sm">
+                    <i class="bi bi-person-plus-fill me-1"></i> Add Player
+                  </button>
+                </div>
+                <p class="text-muted small mb-3">Add all participating player names, preferred positions (Forward, Midfielder, Defender, Goalkeeper), and jersey numbers.</p>
+
+                <div id="dynamic-players-container">
+                  <!-- Filled dynamically by js/contact.js -->
+                </div>
+              </div>
+
+              <!-- Where did you hear about MTL -->
+              <div class="mb-4">
+                <label class="form-label form-label-mtl">8. Where did you hear about MTL? *</label>
+                <select id="reg-source-select" class="form-select form-select-mtl" required>
+                  <option value="Instagram">Instagram Ad / Post</option>
+                  <option value="Friends / Word of Mouth">Friends / Word of Mouth</option>
+                  <option value="Turf Banner">Turf Ground Banner</option>
+                  <option value="WhatsApp">WhatsApp Community / Group</option>
+                  <option value="Google Search">Google Search</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-mtl-primary w-100 justify-content-center py-3 fs-5">
+                <i class="bi bi-send-fill me-2"></i> Submit Team Registration
+              </button>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP & CONTACT US -->
+  <section class="section-pad bg-dark border-top border-secondary border-opacity-10">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-12 col-lg-6">
+          <h3 class="h3 text-white mb-3"><i class="bi bi-geo-alt-fill text-success me-2"></i>Match Venues & Location Map</h3>
+          <p class="text-muted">Interactive map showing primary MTL tournament grounds across Mumbai.</p>
+          <div id="mtl-map-container" class="rounded-4 border border-secondary border-opacity-25" style="height: 380px;"></div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <h3 class="h3 text-white mb-3"><i class="bi bi-envelope-fill text-warning me-2"></i>General Inquiries</h3>
+          <form id="contact-us-form">
+            <div class="mb-3">
+              <label class="form-label form-label-mtl">Your Name</label>
+              <input type="text" id="contact-name" class="form-control form-control-mtl" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label form-label-mtl">Your Email</label>
+              <input type="email" id="contact-email" class="form-control form-control-mtl" required />
+            </div>
+            <div class="mb-3">
+              <label class="form-label form-label-mtl">Message</label>
+              <textarea id="contact-message" class="form-control form-control-mtl" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-mtl-outline w-100 justify-content-center">
+              Send Message <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white border border-success">
+        <div class="modal-body p-4" id="confirmModalBody">
+          <!-- Filled by js/contact.js -->
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <button type="button" class="btn btn-mtl-primary w-100 justify-content-center" data-bs-dismiss="modal">Close & Continue</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <div class="footer-brand mb-2 text-white">MUMBAI TURF LEAGUE</div>
+      <p class="footer-tagline mb-4">Where Mumbai's Turf Champions Rise</p>
+      <p class="text-muted small mb-0">&copy; <span id="footerYear">2026</span> Mumbai Turf League. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Core Scripts -->
+  <script src="../js/store.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/contact.js"></script>
+
+</body>
+
+</html>

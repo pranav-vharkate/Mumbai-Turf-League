@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stats & Highlights — Mumbai Turf League (MTL)</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Bebas Neue + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="../index.html">
+        <img src="../images/general/Logo.jpeg" alt="MTL Logo" class="brand-logo-img" />
+        <span class="brand-text">MTL <span>LEAGUE</span></span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutUs.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="tournaments.html">Tournaments</a></li>
+          <li class="nav-item"><a class="nav-link" href="teams.html">Teams & Players</a></li>
+          <li class="nav-item"><a class="nav-link active" href="stats.html">Stats & Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact & Register</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-register-nav ms-lg-2">Register Team</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="section-pad bg-dark text-center pt-5 mt-5">
+    <div class="container pt-4">
+      <span class="section-subtitle">LEAGUE ANALYTICS & HONORS</span>
+      <h1 class="display-title display-4 text-white">Stats & Individual Awards</h1>
+      <p class="section-desc">Golden Boot, Golden Glove, MVP awards, and tournament statistics leaderboard.</p>
+    </div>
+  </section>
+
+  <!-- AGGREGATE STATS METRICS -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-6">
+          <div class="stat-box">
+            <div class="stat-number" id="stat-total-matches">72</div>
+            <div class="stat-label">Total Matches Played</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-6">
+          <div class="stat-box">
+            <div class="stat-number" id="stat-total-goals">350</div>
+            <div class="stat-label">Total Goals Scored</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS SHOWCASE GRID -->
+  <section class="section-pad bg-dark border-top border-secondary border-opacity-10">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">INDIVIDUAL ACCOLADES</span>
+        <h2 class="section-title">Award Winners</h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Golden Boot -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="mtl-card text-center mtl-card-featured">
+            <div class="card-icon mx-auto text-warning"><i class="bi bi-award-fill"></i></div>
+            <span class="badge-mtl badge-featured mb-2">Golden Boot</span>
+            <h3 class="card-title text-white" id="award-boot-player">Aadesh Sonawane</h3>
+            <p class="text-muted small mb-2" id="award-boot-team">FC Bandra</p>
+            <div class="fw-bold text-success fs-4" id="award-boot-goals">18 Goals</div>
+          </div>
+        </div>
+
+        <!-- Golden Glove -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="mtl-card text-center">
+            <div class="card-icon mx-auto"><i class="bi bi-shield-lock-fill"></i></div>
+            <span class="badge-mtl badge-open mb-2">Golden Glove</span>
+            <h3 class="card-title text-white" id="award-glove-player">Sameer Khan</h3>
+            <p class="text-muted small mb-2" id="award-glove-team">FC Bandra</p>
+            <div class="fw-bold text-info fs-5">6 Clean Sheets</div>
+          </div>
+        </div>
+
+        <!-- MVP -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="mtl-card text-center">
+            <div class="card-icon mx-auto text-warning"><i class="bi bi-star-fill"></i></div>
+            <span class="badge-mtl badge-featured mb-2">Tournament MVP</span>
+            <h3 class="card-title text-white" id="award-mvp-player">Rahul Verma</h3>
+            <p class="text-muted small mb-2" id="award-mvp-team">Powai United</p>
+            <div class="fw-bold text-warning fs-5">Best Overall Player</div>
+          </div>
+        </div>
+
+        <!-- Fair Play -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="mtl-card text-center">
+            <div class="card-icon mx-auto"><i class="bi bi-hand-thumbs-up-fill"></i></div>
+            <span class="badge-mtl badge-soon mb-2">Fair Play Award</span>
+            <h3 class="card-title text-white">Andheri Strikers</h3>
+            <p class="text-muted small mb-2">Team Discipline</p>
+            <div class="fw-bold text-white fs-6">Lowest Cards</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <div class="footer-brand mb-2 text-white">MUMBAI TURF LEAGUE</div>
+      <p class="footer-tagline mb-4">Where Mumbai's Turf Champions Rise</p>
+      <p class="text-muted small mb-0">&copy; <span id="footerYear">2026</span> Mumbai Turf League. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/stats.js"></script>
+
+</body>
+
+</html>

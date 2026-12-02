@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+database/mtl_database_dump.sql
+.pytest_cache/
+.coverage
+htmlcov/
+staticfiles/

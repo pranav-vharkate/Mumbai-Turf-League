@@ -1,0 +1,567 @@
+/* ==========================================================================
+   MUMBAI TURF LEAGUE (MTL) — ADMIN PANEL (admin.css)
+   Clean sidebar layout, tables, cards, form controls
+   ========================================================================== */
+
+/* ----------- BASE LAYOUT ----------- */
+.admin-body {
+  background: #0A0C10;
+  min-height: 100vh;
+  font-family: 'DM Sans', 'Inter', sans-serif;
+}
+
+/* ----------- LOGIN OVERLAY ----------- */
+#admin-login-overlay {
+  background: linear-gradient(135deg, #0A0C10 0%, #0d1520 100%);
+}
+
+.admin-login-card {
+  background: #161A22;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 420px;
+  width: 90%;
+}
+
+.admin-login-card .brand-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 4px;
+  color: #fff;
+}
+
+.admin-login-card .brand-text span {
+  color: #00E676;
+}
+
+/* ----------- SIDEBAR ----------- */
+.admin-sidebar {
+  min-height: 100vh;
+  background: #11141C;
+  border-right: 1px solid rgba(255,255,255,0.07);
+  padding: 24px 12px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.admin-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  margin-bottom: 16px;
+}
+
+.admin-sidebar-brand .brand-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  color: #fff;
+}
+
+.admin-sidebar-brand .brand-text span {
+  color: #00E676;
+}
+
+/* ----------- NAV ITEMS ----------- */
+.admin-nav-item {
+  color: #CBD5E1;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 4px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+}
+
+.admin-nav-item:hover {
+  background: rgba(0, 230, 118, 0.08);
+  color: #00E676;
+}
+
+.admin-nav-item.active {
+  background: rgba(0, 230, 118, 0.14);
+  color: #00E676;
+  border-left: 3px solid #00E676;
+  padding-left: 13px;
+}
+
+.admin-nav-item i {
+  font-size: 1.1rem;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.admin-nav-divider {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  margin: 16px 0;
+}
+
+/* ----------- MAIN CONTENT ----------- */
+#admin-main-content {
+  min-height: 100vh;
+}
+
+.admin-content-area {
+  padding: 32px;
+  background: #0A0C10;
+  min-height: 100vh;
+}
+
+/* ----------- METRIC CARDS ----------- */
+.admin-metric-card {
+  background: #161A22;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.admin-metric-card:hover {
+  border-color: rgba(0, 230, 118, 0.3);
+  transform: translateY(-3px);
+}
+
+.admin-metric-card .metric-value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3.2rem;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.admin-metric-card .metric-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #CBD5E1;
+}
+
+/* ----------- SECTION CARDS ----------- */
+.admin-section-card {
+  background: #161A22;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.admin-section-card .card-header-bar {
+  padding: 18px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.admin-section-card .card-header-bar h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.admin-section-card .card-body-inner {
+  padding: 24px;
+}
+
+/* ----------- GENERATOR BOX ----------- */
+.fixture-gen-box {
+  background: linear-gradient(135deg, rgba(0,230,118,0.05) 0%, rgba(255,215,0,0.04) 100%);
+  border: 1px dashed rgba(0,230,118,0.35);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+/* ----------- DATA TABLE ----------- */
+.admin-table {
+  color: #CBD5E1;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.admin-table thead th {
+  background: #1A1F2B;
+  color: #94A3B8 !important;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 14px 16px;
+  white-space: nowrap;
+}
+
+.admin-table tbody td {
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  padding: 14px 16px;
+  font-size: 0.9rem;
+  color: #CBD5E1 !important;
+  background: transparent;
+}
+
+.admin-table tbody tr:hover td {
+  background: rgba(255,255,255,0.02);
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ----------- STATUS BADGES ----------- */
+.badge-status-pending {
+  background: rgba(255, 215, 0, 0.15);
+  color: #FFD700;
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-status-approved {
+  background: rgba(0, 230, 118, 0.15);
+  color: #00E676;
+  border: 1px solid rgba(0, 230, 118, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-status-open {
+  background: rgba(41,182,246,0.15);
+  color: #29B6F6;
+  border: 1px solid rgba(41,182,246,0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+
+.badge-status-completed {
+  background: rgba(100,116,139,0.25);
+  color: #CBD5E1;
+  border: 1px solid rgba(100,116,139,0.4);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+
+/* ----------- FORM CONTROLS ----------- */
+.form-control-dark {
+  background: rgba(255,255,255,0.04) !important;
+  border: 1px solid rgba(255,255,255,0.1) !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  padding: 10px 14px !important;
+  font-size: 0.92rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.form-control-dark:focus {
+  border-color: #00E676 !important;
+  box-shadow: 0 0 0 3px rgba(0,230,118,0.12) !important;
+  background: rgba(255,255,255,0.06) !important;
+}
+
+.form-control-dark option {
+  background: #1A1F2B;
+  color: #fff;
+}
+
+.form-label-dark {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #CBD5E1;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ----------- MODAL OVERRIDES ----------- */
+.admin-modal .modal-content {
+  background: #161A22;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 16px;
+  color: #fff;
+}
+
+.admin-modal .modal-header {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 18px 24px;
+}
+
+.admin-modal .modal-footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 16px 24px;
+}
+
+.admin-modal .modal-body {
+  padding: 24px;
+}
+
+/* ----------- SCORE INPUTS ----------- */
+.score-input-sm {
+  width: 54px !important;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem !important;
+  background: rgba(255,255,255,0.05) !important;
+  border: 1px solid rgba(255,255,255,0.12) !important;
+  color: #FFD700 !important;
+  border-radius: 6px !important;
+  padding: 6px 4px !important;
+  display: inline-block;
+  -moz-appearance: textfield;
+}
+
+.score-input-sm::-webkit-inner-spin-button,
+.score-input-sm::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ----------- BUTTONS ----------- */
+.btn-admin-primary {
+  background: linear-gradient(135deg, #00E676, #00C853);
+  color: #000;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-admin-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0,230,118,0.3);
+  color: #000;
+}
+
+.btn-admin-warning {
+  background: rgba(255,215,0,0.15);
+  color: #FFD700;
+  border: 1px solid rgba(255,215,0,0.35);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-admin-warning:hover {
+  background: rgba(255,215,0,0.25);
+  color: #FFD700;
+}
+
+.btn-admin-success {
+  background: rgba(0,230,118,0.15);
+  color: #00E676;
+  border: 1px solid rgba(0,230,118,0.35);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-admin-success:hover {
+  background: rgba(0,230,118,0.25);
+  color: #00E676;
+}
+
+.btn-admin-danger {
+  background: rgba(255,82,82,0.12);
+  color: #FF5252;
+  border: 1px solid rgba(255,82,82,0.3);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-admin-danger:hover {
+  background: rgba(255,82,82,0.22);
+}
+
+.btn-admin-info {
+  background: rgba(41, 182, 246, 0.15);
+  color: #29B6F6;
+  border: 1px solid rgba(41, 182, 246, 0.35);
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.btn-admin-info:hover {
+  background: rgba(41, 182, 246, 0.25);
+  color: #fff;
+  border-color: rgba(41, 182, 246, 0.5);
+}
+
+/* ----------- TEAM CLICKABLE ROWS ----------- */
+.team-table-row {
+  transition: background-color 0.15s ease;
+}
+
+.team-table-row:hover td {
+  background: rgba(0, 230, 118, 0.04) !important;
+}
+
+.team-click-name {
+  transition: color 0.15s ease;
+}
+
+.team-table-row:hover .team-click-name {
+  color: #00E676 !important;
+}
+
+/* ----------- ANTI-OVERLAP & TABLE SPACING ----------- */
+.admin-table {
+  min-width: 780px;
+}
+
+.admin-table th,
+.admin-table td {
+  vertical-align: middle;
+}
+
+.admin-table td .btn-admin-primary,
+.admin-table td .btn-admin-warning,
+.admin-table td .btn-admin-success,
+.admin-table td .btn-admin-danger,
+.admin-table td .btn-admin-info {
+  white-space: nowrap;
+}
+
+/* ----------- CUSTOM SCROLLBARS ----------- */
+.admin-sidebar::-webkit-scrollbar,
+.table-responsive::-webkit-scrollbar,
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.admin-sidebar::-webkit-scrollbar-track,
+.table-responsive::-webkit-scrollbar-track,
+::-webkit-scrollbar-track {
+  background: #0D1017;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb,
+.table-responsive::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 4px;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb:hover,
+.table-responsive::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:hover {
+  background: #00E676;
+}
+
+/* ----------- MOBILE RESPONSIVE ----------- */
+@media (max-width: 767px) {
+  .admin-sidebar {
+    min-height: auto;
+    height: auto;
+    position: static;
+  }
+
+  .admin-content-area {
+    padding: 20px 16px;
+  }
+
+  .admin-metric-card .metric-value {
+    font-size: 2.5rem;
+  }
+}
+
+/* ----------- TOAST ----------- */
+#mtl-toast-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.mtl-toast {
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 340px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  transform: translateX(20px);
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.25,0.8,0.25,1);
+}
+
+.mtl-toast.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.mtl-toast.success { background: #00E676; color: #000; }
+.mtl-toast.danger  { background: #FF5252; color: #fff; }
+.mtl-toast.info    { background: #29B6F6; color: #000; }
+.mtl-toast.warning { background: #FFD700; color: #000; }
+
+/* Extras: readable bold text in admin tables */
+.admin-table td b { color: #fff; }

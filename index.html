@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mumbai Turf League (MTL) – Where Mumbai's Turf Champions Rise</title>
+  <meta name="description" content="Official platform for Mumbai Turf League. Browse tournament schedules, team standings, player stats, and register your team online." />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Bebas Neue + DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="images/general/Logo.jpeg" alt="MTL Logo" class="brand-logo-img" />
+        <span class="brand-text">MTL <span>LEAGUE</span></span>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/aboutUs.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/tournaments.html">Tournaments</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/teams.html">Teams & Players</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/stats.html">Stats & Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="pages/contact.html">Contact & Register</a></li>
+        </ul>
+        <a href="pages/contact.html" class="btn btn-register-nav ms-lg-2">Register Team</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER SECTION -->
+  <section class="hero-section text-center text-white">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <i class="bi bi-trophy-fill"></i> Season 2026 Registration Open
+      </div>
+      <h1 class="hero-title">MUMBAI TURF LEAGUE</h1>
+      <p class="hero-tagline">Where Mumbai's Turf Champions Rise</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="pages/contact.html" class="btn btn-mtl-primary">
+          <i class="bi bi-pencil-fill"></i> Register Your Team
+        </a>
+        <a href="pages/tournaments.html" class="btn btn-mtl-outline">
+          <i class="bi bi-calendar3"></i> View Fixtures & Results
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING TOURNAMENTS SECTION -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">DON'T MISS THE ACTION</span>
+        <h2 class="section-title">Upcoming Tournaments</h2>
+        <p class="section-desc">Reserve your team's slot before registrations close</p>
+      </div>
+
+      <div class="row g-4" id="home-tournaments-grid">
+        <!-- Dynamically rendered by js/home.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK STATS SECTION -->
+  <section class="section-pad bg-dark border-top border-bottom border-secondary border-opacity-10" id="home-stats-section">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <div class="stat-number stat-counter" data-target="24">0</div>
+            <div class="stat-label">Registered Teams</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <div class="stat-number stat-counter" data-target="72">0</div>
+            <div class="stat-label">Matches Played</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <div class="stat-number stat-counter" data-target="350">0</div>
+            <div class="stat-label">Total Goals</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-box">
+            <div class="stat-number stat-counter" data-target="6">0</div>
+            <div class="stat-label">Trophy Champions</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST NEWS & ANNOUNCEMENTS -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-subtitle">STAY INFORMED</span>
+        <h2 class="section-title">Latest League News</h2>
+        <p class="section-desc">Match reports, announcements, and venue highlights</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="mtl-card">
+            <img src="images/general/istockphoto-1336646871-612x612.jpg" alt="Finals" class="img-fluid rounded mb-3" style="aspect-ratio:16/9; object-fit:cover;" />
+            <span class="badge-mtl badge-featured mb-2">Match Report</span>
+            <h4 class="card-title">FC Bandra Clinches Season 2 Premier Title</h4>
+            <p class="text-muted small">In a thrilling 3-2 comeback victory at Goregaon Turf Arena, FC Bandra lifted the trophy.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="mtl-card">
+            <img src="images/general/istockphoto-1610631888-612x612.jpg" alt="Registration" class="img-fluid rounded mb-3" style="aspect-ratio:16/9; object-fit:cover;" />
+            <span class="badge-mtl badge-open mb-2">Registration</span>
+            <h4 class="card-title">Season 3 Registrations Now Live!</h4>
+            <p class="text-muted small">24 slots available for the upcoming summer championship. Register your squad early.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="mtl-card">
+            <img src="images/general/vibrant-soccer-ball-in-stadium-during-match-day-photo.jpg" alt="Venue" class="img-fluid rounded mb-3" style="aspect-ratio:16/9; object-fit:cover;" />
+            <span class="badge-mtl badge-soon mb-2">Venue Update</span>
+            <h4 class="card-title">Powai Turf Added as Official Night Venue</h4>
+            <p class="text-muted small">Featuring floodlights and premium FIFA-grade astroturf for night matches.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS STRIP -->
+  <!-- <section class="py-5 bg-dark border-top border-secondary border-opacity-10 text-center">
+    <div class="container">
+      <span class="section-subtitle mb-4 d-block">OFFICIAL LEAGUE SPONSORS & PARTNERS</span>
+      <div class="d-flex justify-content-center align-items-center gap-5 flex-wrap opacity-75">
+        <span class="fs-4 font-monospace fw-bold text-white"><i class="bi bi-lightning-fill text-warning me-1"></i> TURF POWER</span>
+        <span class="fs-4 font-monospace fw-bold text-white"><i class="bi bi-shield-check text-success me-1"></i> MUMBAI SPORTS</span>
+        <span class="fs-4 font-monospace fw-bold text-white"><i class="bi bi-dribbble text-info me-1"></i> HYDRA GEAR</span>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <div class="footer-brand mb-2 text-white">MUMBAI TURF LEAGUE</div>
+      <p class="footer-tagline mb-4">Where Mumbai's Turf Champions Rise</p>
+      
+      <div class="d-flex justify-content-center gap-3 mb-4">
+        <a href="https://www.instagram.com/mumbaiturfleague" target="_blank" class="social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://wa.me/919876543210" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        <a href="#" class="social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      </div>
+
+      <p class="text-muted small mb-0">&copy; <span id="footerYear">2026</span> Mumbai Turf League. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float" title="Contact on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Core Scripts -->
+  <script src="js/store.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+
+</html>
